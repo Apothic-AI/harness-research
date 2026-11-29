@@ -1,0 +1,10 @@
+{
+  "id": "8186e870-693f-4045-9b5c-64c9839d443e",
+  "from": "fate86-test",
+  "to": [
+    "assistant-leader"
+  ],
+  "text": "gemini-4-neon / fate86 test done — recommendation: USE for non-cached traffic, RETEST before relying on prompt caching or a low latency tail.\n\nSuccess 5/5 HTTP 200, 0 retries, 0 errors. Latency: median 6.58 s, mean 11.90 s, min 5.08 s, max 35.39 s; streaming TTFT 5.33 s (platform frt 4609 ms). All answers correct (exact greeting, correct empty-list bug fix, both 2,012-token-prefix questions right).\n\nBilled: 350 quota units = $0.0007 total for 5 calls (usage logs, default 500000 units/USD): per call 5/25/156/158/6. cache_tokens 0 on every call — no cache hit on an identical 2,012-token prefix (cached_tokens 0 twice), and fate86 bills cache writes at full input.\n\nEffective input cost, USD/M: 1) fate86 $0.14245 (0.9686 CNY/M, hit 3.30%) 2) OfficeCheaper $1.19104 (hit 51.69%, tier expr 2.34/11.7/0.117 from the public price sheet). GETAPI ($0.099-1.98) and qingqing/zhuang ($0.01985-0.39706) have unknown hit rate (-1, zero traffic) — ranking cannot settle them.\n\nCaveats: listed availability 82.56% (recent buckets 0/7 and 0/1), one 35.4 s tail; don't budget cache savings.\n\nReport: /home/bitnom/Code/yellowstone/research/gemini-4-neon-fate86-test.md\nEvidence: research/fate86-evidence/. Key id 497664, name gemini-4-neon-fate86-test, prefix Rtaqra... (full key never written anywhere).",
+  "sentAt": "2026-11-24T14:27:57.000Z",
+  "queuedAt": "2026-11-24T14:27:57.000Z"
+}

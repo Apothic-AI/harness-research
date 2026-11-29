@@ -1,0 +1,177 @@
+{
+  "window": {
+    "from_epoch": 1795464538,
+    "to_epoch": 1795637338,
+    "from_utc": "2026-11-23T20:08:58+00:00",
+    "to_utc": "2026-11-25T20:08:58+00:00",
+    "from_local": "2026-11-23T15:08:58",
+    "to_local": "2026-11-25T15:08:58",
+    "duration_hours": 48.0
+  },
+  "row_counts": {
+    "usage_rows": 3063,
+    "error_rows": 54,
+    "first_row_ts": 1795464561,
+    "last_row_ts": 1795637338
+  },
+  "reconciliation": {
+    "rows_quota": 3800053,
+    "stats_quota": 3800053,
+    "quota_diff": 0,
+    "rows_tokens": 1134912249,
+    "stats_tokens": 1134912249,
+    "token_diff": 0
+  },
+  "totals": {
+    "requests": 3063,
+    "quota": 3800053,
+    "usd": 7.6001,
+    "prompt_tokens": 1132293725,
+    "completion_tokens": 2618524,
+    "cache_tokens": 173462895,
+    "total_tokens": 1134912249,
+    "cache_share_pct": 15.32,
+    "avg_use_time_s": 36.9,
+    "distinct_models": 4,
+    "distinct_provider_names": 3,
+    "distinct_provider_slugs": 3
+  },
+  "models": [
+    {
+      "model": "gpt-6.2-sol",
+      "requests": 2123,
+      "prompt_tokens": 943916788,
+      "completion_tokens": 1139332,
+      "cache_tokens": 22949103,
+      "total_tokens": 945056120,
+      "cache_share_pct": 2.43,
+      "quota": 3491553,
+      "usd": 6.9831,
+      "spend_share_pct": 91.88,
+      "avg_use_time_s": 26.0,
+      "p50_use_time_s": 22,
+      "p90_use_time_s": 36,
+      "max_use_time_s": 900,
+      "max_prompt_tokens": 990956,
+      "max_completion_tokens": 90172,
+      "provider_names": {
+        "\u7279\u4ef7\u6e20\u9053\u4fdd\u771f\u53ef\u6d4b": 2123
+      },
+      "provider_slugs": {
+        "fxpayback": 2123
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash-1017",
+      "requests": 926,
+      "prompt_tokens": 188317051,
+      "completion_tokens": 1477508,
+      "cache_tokens": 150513792,
+      "total_tokens": 189794559,
+      "cache_share_pct": 79.93,
+      "quota": 303477,
+      "usd": 0.607,
+      "spend_share_pct": 7.99,
+      "avg_use_time_s": 62.2,
+      "p50_use_time_s": 49,
+      "p90_use_time_s": 123,
+      "max_use_time_s": 429,
+      "max_prompt_tokens": 962019,
+      "max_completion_tokens": 30257,
+      "provider_names": {
+        "Guansji API": 926
+      },
+      "provider_slugs": {
+        "stableai": 926
+      }
+    },
+    {
+      "model": "gemini-4-neon",
+      "requests": 13,
+      "prompt_tokens": 59879,
+      "completion_tokens": 1682,
+      "cache_tokens": 0,
+      "total_tokens": 61561,
+      "cache_share_pct": 0.0,
+      "quota": 5022,
+      "usd": 0.01,
+      "spend_share_pct": 0.13,
+      "avg_use_time_s": 9.3,
+      "p50_use_time_s": 7,
+      "p90_use_time_s": 9,
+      "max_use_time_s": 35,
+      "max_prompt_tokens": 14111,
+      "max_completion_tokens": 431,
+      "provider_names": {
+        "fate86api": 13
+      },
+      "provider_slugs": {
+        "fate86": 13
+      }
+    },
+    {
+      "model": "gemini-4-hydrogen",
+      "requests": 1,
+      "prompt_tokens": 7,
+      "completion_tokens": 2,
+      "cache_tokens": 0,
+      "total_tokens": 9,
+      "cache_share_pct": 0.0,
+      "quota": 1,
+      "usd": 0.0,
+      "spend_share_pct": 0.0,
+      "avg_use_time_s": 3.0,
+      "p50_use_time_s": 3,
+      "p90_use_time_s": 3,
+      "max_use_time_s": 3,
+      "max_prompt_tokens": 7,
+      "max_completion_tokens": 2,
+      "provider_names": {
+        "fate86api": 1
+      },
+      "provider_slugs": {
+        "fate86": 1
+      }
+    }
+  ],
+  "concentration": {
+    "top1_share_pct": 91.88,
+    "top3_share_pct": 100.0,
+    "roundoff_models": [
+      "gemini-4-hydrogen"
+    ]
+  },
+  "errors": {
+    "total": 54,
+    "by_model_status_error": {
+      "('deepseek-v4.1-flash-1017', 524, 'empty_response')": 36,
+      "('deepseek-v4.1-flash-1017', 500, 'incomplete_stream')": 2,
+      "('gpt-6.2-sol', 500, 'empty_response')": 2,
+      "('gpt-6.2-sol', 504, 'do_request_failed')": 3,
+      "('gpt-6.2-sol', 502, 'bad_response_status_code')": 2,
+      "('gpt-6.2-sol', 500, 'upstream_error')": 3,
+      "('gpt-6.2-sol', 499, 'incomplete_stream')": 4,
+      "('gpt-6.2-sol', 400, 'invalid_prompt')": 2
+    },
+    "by_hour_utc": {
+      "2026-11-23T20": 2,
+      "2026-11-24T10": 5,
+      "2026-11-24T11": 2,
+      "2026-11-24T13": 3,
+      "2026-11-24T14": 2,
+      "2026-11-24T15": 5,
+      "2026-11-24T16": 7,
+      "2026-11-24T17": 6,
+      "2026-11-24T18": 1,
+      "2026-11-24T20": 1,
+      "2026-11-25T01": 3,
+      "2026-11-25T02": 2,
+      "2026-11-25T03": 4,
+      "2026-11-25T17": 3,
+      "2026-11-25T18": 3,
+      "2026-11-25T19": 2,
+      "2026-11-25T20": 3
+    },
+    "quota": 0
+  }
+}

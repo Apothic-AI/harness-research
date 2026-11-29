@@ -1,0 +1,28 @@
+HTTP/2 200 
+access-control-allow-headers: Authorization, Content-Type, X-Api-Key, X-Goog-Api-Key, Anthropic-Version, Anthropic-Beta
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+access-control-allow-origin: *
+access-control-expose-headers: X-CPA-TRACE-ID, X-CPA-VERSION, X-CPA-COMMIT, X-CPA-BUILD-DATE, X-CPA-SUPPORT-PLUGIN, X-CPA-HOME-VERSION, X-CPA-HOME-BUILD-DATE, X-SERVER-VERSION, X-SERVER-BUILD-DATE, Location, Retry-After, ETag, X-Request-Id, OpenAI-Request-Id
+cf-cache-status: DYNAMIC
+cf-ray: a5fc546f5cf7daa5-SIN
+content-type: application/json
+date: Tue, 24 Nov 2026 23:52:55 GMT
+expect-ct: max-age=86400, enforce
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+permissions-policy: geolocation=()
+referrer-policy: same-origin
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=AA83d1OhH3qW8GzlQFl2861DMpt%2BJwaz20x0R3fjNc%2B0g1AUD6%2F3J5Jkg1BOBiHMYV%2Fxm4%2Ftn5qi29NRoQK0BfoOYSN1P2QVeqkDDhftUJ0kBpgtuT1hoh4xyA%3D%3D"}]}
+server: railway-hikari
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-cpa-trace-id: 20261125075254-249c1fa60bc0f79d-01a20ffa-0af3-7127-9a2e-b3faeeb68e3a
+x-frame-options: SAMEORIGIN
+x-new-api-version: 
+x-oneapi-request-id: 202611242352524778745058268d9d6MwbHRzV6
+x-railway-request-id: LEN_GRwNQy6fAAcfO8poTA
+x-xss-protection: 1; mode=block
+content-length: 657
+x-hikari-trace: atl1.mwdw
+x-railway-edge: atl1
+

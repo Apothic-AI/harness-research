@@ -1,0 +1,269 @@
+=== RELAY.FAST (8 billed rows, 11:41:27-12:09:58) ===
+totals: prompt=1608883 cache=982784 noncache=626099 completion=55059 cost=$0.012988
+LSQ implied $/M: input=0.015003 completion=0.059967 cache_read=0.00029818
+candidate $/M:   input=0.015 completion=0.06 cache_read=0.0003 -> max|delta| per row = $0.00000093
+billed buckets: {
+ "input_noncache": 0.009391485,
+ "cache_read": 0.0002948352,
+ "completion": 0.0033035399999999998
+}
+effective $/M: {
+ "prompt_side_with_cache": 0.006020524923192053,
+ "completion": 0.06,
+ "all_tokens_blended": 0.007805560530355025
+}
+per request $0.0016235; cache share 61.1% (row range [0.0, 97.61783536089956])
+implied cache-read price per row (residual/cache at 0.015 & 0.06 $/M):
+  12:09:58 cache= 180224 cost=$0.000720 delta=$-0.0000006 impliedK=0.000296 $/M
+  12:04:17 cache= 172032 cost=$0.002014 delta=$-0.0000006 impliedK=0.000297 $/M
+  12:01:18 cache= 157696 cost=$0.002476 delta=$-0.0000003 impliedK=0.000298 $/M
+  11:56:23 cache=      0 cost=$0.001910 delta=$-0.0000006 impliedK=n/a $/M
+  11:50:38 cache= 163840 cost=$0.000546 delta=$-0.0000003 impliedK=0.000298 $/M
+  11:47:21 cache=  28416 cost=$0.004140 delta=$+0.0000009 impliedK=0.000333 $/M
+  11:43:20 cache= 143360 cost=$0.000560 delta=$-0.0000001 impliedK=0.000300 $/M
+  11:41:27 cache= 137216 cost=$0.000622 delta=$-0.0000003 impliedK=0.000298 $/M
+
+=== SUBROUTER burst (12:15:00-now) ===
+{
+ "quota": 7827,
+ "usd": 0.015654,
+ "totals": {
+  "prompt": 1967286,
+  "noncache": 859830,
+  "cache": 1107456,
+  "completion": 81543
+ },
+ "providers": {
+  "Guansji API/stableai": 28
+ },
+ "rate_combos": {
+  "(0.00648, 4, 0.020061728395061727)": 28
+ },
+ "marginal_$M": {
+  "input": 0.01296,
+  "completion": 0.05184,
+  "cache_read": 0.00026,
+  "cache_creation_5m": 0.01296,
+  "cache_creation_1h": 0.02592
+ },
+ "billed_buckets_usd": {
+  "noncache_prompt": 0.011143396799999998,
+  "completion": 0.00422718912,
+  "cache_read": 0.00028793856
+ },
+ "quota_reconciliation_error": 2.2622399999991103,
+ "effective_$M": {
+  "prompt_side_with_cache": 0.005810713521064045,
+  "noncache_prompt": 0.012959999999999998,
+  "completion": 0.05183999999999999,
+  "all_tokens_blended": 0.007640461941919018
+ },
+ "per_request_usd": 0.0005590714285714286,
+ "cache_share_pct": 56.29359432233036,
+ "cache_share_range_pct": [
+  0.0,
+  98.67783466311045
+ ],
+ "span": [
+  "12:22:14",
+  "12:46:35"
+ ],
+ "stats": {
+  "quota": 7827,
+  "rpm": 2,
+  "token": 2048829,
+  "tpm": 211921
+ },
+ "stats_vs_rows": {
+  "quota_diff": 0,
+  "token_diff": 0
+ }
+}
+
+=== SUBROUTER day ===
+{
+ "quota": 10352,
+ "usd": 0.020704,
+ "totals": {
+  "prompt": 2571402,
+  "noncache": 1136906,
+  "cache": 1434496,
+  "completion": 108028
+ },
+ "providers": {
+  "Guansji API/stableai": 39
+ },
+ "rate_combos": {
+  "(0.00648, 4, 0.020061728395061727)": 39
+ },
+ "marginal_$M": {
+  "input": 0.01296,
+  "completion": 0.05184,
+  "cache_read": 0.00026,
+  "cache_creation_5m": 0.01296,
+  "cache_creation_1h": 0.02592
+ },
+ "billed_buckets_usd": {
+  "noncache_prompt": 0.014734301759999999,
+  "completion": 0.00560017152,
+  "cache_read": 0.00037296895999999996
+ },
+ "quota_reconciliation_error": 1.7211199999983364,
+ "effective_$M": {
+  "prompt_side_with_cache": 0.005875110433918927,
+  "noncache_prompt": 0.012959999999999998,
+  "completion": 0.05184,
+  "all_tokens_blended": 0.007727016566956405
+ },
+ "per_request_usd": 0.0005308717948717948,
+ "cache_share_pct": 55.78653201638639,
+ "cache_share_range_pct": [
+  0.0,
+  98.67783466311045
+ ],
+ "span": [
+  "01:50:38",
+  "12:46:35"
+ ],
+ "stats": {
+  "quota": 10352,
+  "rpm": 2,
+  "token": 2679430,
+  "tpm": 211921
+ },
+ "stats_vs_rows": {
+  "quota_diff": 0,
+  "token_diff": 0
+ }
+}
+
+=== SUBROUTER first 8-row sample (12:22:14-12:27:30) ===
+{
+ "quota": 3309,
+ "usd": 0.006618,
+ "totals": {
+  "prompt": 743649,
+  "noncache": 467553,
+  "cache": 276096,
+  "completion": 9411
+ },
+ "providers": {
+  "Guansji API/stableai": 8
+ },
+ "rate_combos": {
+  "(0.00648, 4, 0.020061728395061727)": 8
+ },
+ "marginal_$M": {
+  "input": 0.01296,
+  "completion": 0.05184,
+  "cache_read": 0.00026,
+  "cache_creation_5m": 0.01296,
+  "cache_creation_1h": 0.02592
+ },
+ "billed_buckets_usd": {
+  "noncache_prompt": 0.006059486879999999,
+  "completion": 0.00048786623999999996,
+  "cache_read": 7.178496e-05
+ },
+ "quota_reconciliation_error": 0.569039999999859,
+ "effective_$M": {
+  "prompt_side_with_cache": 0.008244846479992577,
+  "noncache_prompt": 0.012959999999999998,
+  "completion": 0.05183999999999999,
+  "all_tokens_blended": 0.008788144370966457
+ },
+ "per_request_usd": 0.00082725,
+ "cache_share_pct": 37.12719307092459,
+ "cache_share_range_pct": [
+  0.0,
+  98.67783466311045
+ ],
+ "span": [
+  "12:22:14",
+  "12:27:30"
+ ]
+}
+
+=== CROSS PRICING (burst) ===
+{
+ "relay_actual_usd": 0.012988,
+ "relay_workload_at_subrouter_rates_usd": 0.01122402544,
+ "relay_saving_if_on_subrouter_usd": 0.0017639745599999992,
+ "relay_saving_pct": 13.581571912534644,
+ "subrouter_burst_actual_usd": 0.015654,
+ "subrouter_workload_at_relay_rates_usd": 0.018122266799999998,
+ "subrouter_extra_if_on_relay_usd": 0.002468266799999997,
+ "subrouter_extra_pct": 15.767642775009563,
+ "rate_ratio_subrouter_over_relay": {
+  "input": 0.864,
+  "completion": 0.864,
+  "cache_read": 0.8666666666666667
+ }
+}
+
+=== WORKED EXAMPLES (residual method at input 0.015, completion 0.06 $/M) ===
+12:09:58: prompt=184622 cache=180224 noncache=4398 completion=10010
+  noncache 4398 x 0.015/M = $0.00006597; completion 10010 x 0.06/M = $0.00060060
+  residual $0.000720 - $0.00066657 = $0.00005343 / 180224 cache tok = $0.000296/M
+11:50:38: prompt=172527 cache=163840 noncache=8687 completion=6114
+  noncache 8687 x 0.015/M = $0.00013030; completion 6114 x 0.06/M = $0.00036684
+  residual $0.000546 - $0.00049714 = $0.00004886 / 163840 cache tok = $0.000298/M
+
+=== IDENTITY ===
+{
+ "relay_rows": 8,
+ "relay_span": [
+  "11:41:27",
+  "12:09:58"
+ ],
+ "subrouter_day_usage_rows": 39,
+ "subrouter_day_span": [
+  "01:50:38",
+  "12:46:35"
+ ],
+ "subrouter_day_times": [
+  "01:50:38",
+  "01:51:10",
+  "01:53:05",
+  "01:53:32",
+  "01:55:36",
+  "01:56:12",
+  "01:58:34",
+  "01:59:17",
+  "02:00:07",
+  "02:01:26",
+  "02:01:56",
+  "12:22:14",
+  "12:24:45",
+  "12:25:07",
+  "12:25:26",
+  "12:25:52",
+  "12:26:07",
+  "12:26:44",
+  "12:27:30",
+  "12:28:01",
+  "12:28:28",
+  "12:28:35",
+  "12:28:46",
+  "12:29:45",
+  "12:30:47",
+  "12:32:11",
+  "12:35:34",
+  "12:38:55",
+  "12:39:08",
+  "12:39:22",
+  "12:39:38",
+  "12:40:12",
+  "12:40:42",
+  "12:42:54",
+  "12:43:06",
+  "12:44:18",
+  "12:44:44",
+  "12:45:49",
+  "12:46:35"
+ ],
+ "subrouter_rows_in_relay_window_model_filtered": 0,
+ "subrouter_rows_in_relay_window_all_models": 0,
+ "same_timestamps": [],
+ "same_prompt_completion_pairs": []
+}

@@ -1,0 +1,12 @@
+relay.fast request log — model deepseek-v4.1-flash-1017 (deepseek-standard · 0.1x), all on 2026-11-25, pi v1.6.0, thinking= max
+Format per row: timestamp | kind | prompt_tokens / completion_tokens | cache_read | cost_usd | wall | stream t/s
+
+12:09:58 | Usage | 184,622 / 10,010 | Cache↓ 180,224 | $0.00072  | 5m38s wall, 1m52s gen, 30 t/s
+12:04:17 | Usage | 293,904 /  2,248 | Cache↓ 172,032 | $0.002014 | 2m55s / 2m06s, 13 t/s
+12:01:18 | Usage | 282,366 /  9,315 | Cache↓ 157,696 | $0.002476 | 4m46s / 1m39s, 33 t/s
+11:56:23 | Usage |  92,815 /  8,640 | (none)         | $0.00191  | 6m54s / 1m23s, 21 t/s
+11:56:23 | Error | - | - | - | "This model is temporarily unavailable on the current source..." (request id 202611251649284838301718268d9d6BDKF6r5q)
+11:50:38 | Usage | 172,527 /  6,114 | Cache↓ 163,840 | $0.000546 | 3m14s / 1m15s, 32 t/s
+11:47:21 | Usage | 273,154 /  7,658 | Cache↓  28,416 | $0.00414  | 3m57s / 1m10s, 32 t/s
+11:43:20 | Usage | 159,266 /  4,641 | Cache↓ 143,360 | $0.00056  | 1m49s / 1m17s, 43 t/s
+11:41:27 | Usage | 150,229 /  6,433 | Cache↓ 137,216 | $0.000622 | 4m40s / 2m16s, 23 t/s

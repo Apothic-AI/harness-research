@@ -1,0 +1,16 @@
+HTTP/2 200 
+cache-control: no-cache
+content-type: text/event-stream
+date: Tue, 24 Nov 2026 14:07:48 GMT
+permissions-policy: geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: railway-hikari
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-new-api-version: 
+x-oneapi-request-id: 20261124140744263985193pOgHthPu
+x-railway-request-id: dfkVv0fjQVqKPZEIozsQ6Q
+x-railway-edge: atl1
+x-hikari-trace: atl1.mwdw
+

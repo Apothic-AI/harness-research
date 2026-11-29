@@ -1,0 +1,18 @@
+{
+  "id": 497664,
+  "name": "gemini-4-neon-fate86-test",
+  "status": 1,
+  "created_time": 1795529208,
+  "group": "provider:fate86",
+  "model_limits_enabled": true,
+  "model_limits": "gemini-4-neon",
+  "remain_quota": 0,
+  "unlimited_quota": true,
+  "used_quota": 0,
+  "subrouter_providers": "",
+  "subrouter_route_preference": "price_first",
+  "cross_group_retry": false,
+  "load_balance_enabled": false,
+  "include_cache_hit_rate": false,
+  "key_prefix": "Rtaqra\u2026<redacted:48 chars>"
+}

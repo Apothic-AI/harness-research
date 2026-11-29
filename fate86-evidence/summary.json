@@ -1,0 +1,192 @@
+[
+  {
+    "tag": "01-greeting",
+    "request_index": 1,
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "timing": {
+      "http_code": 200,
+      "time_namelookup": 0.035939,
+      "time_connect": 0.056423,
+      "time_starttransfer": 6.926657,
+      "time_total": 6.926944,
+      "size_download": 670
+    },
+    "content": "hello from gemini-4-neon.",
+    "usage": {
+      "prompt_tokens": 19,
+      "completion_tokens": 9,
+      "total_tokens": 28,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 19,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    },
+    "error": null
+  },
+  {
+    "tag": "02-coding",
+    "request_index": 2,
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "timing": {
+      "http_code": 200,
+      "time_namelookup": 0.036902,
+      "time_connect": 0.063966,
+      "time_starttransfer": 6.575845,
+      "time_total": 6.576002,
+      "size_download": 792
+    },
+    "content": "```python\ndef max_of(xs):\n    if not xs:\n        return None\n    m = xs[0]\n    for x in xs:\n        if x > m: m = x\n    return m\n```",
+    "usage": {
+      "prompt_tokens": 80,
+      "completion_tokens": 51,
+      "total_tokens": 131,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 80,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    },
+    "error": null
+  },
+  {
+    "tag": "03-cache-a",
+    "request_index": 3,
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "timing": {
+      "http_code": 200,
+      "time_namelookup": 0.034977,
+      "time_connect": 0.071318,
+      "time_starttransfer": 35.38958,
+      "time_total": 35.389796,
+      "size_download": 750
+    },
+    "content": "Based on the provided excerpt, the procedural codename of the archival subsystem is **KESTREL-9**.",
+    "usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 22,
+      "total_tokens": 2034,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 2012,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    },
+    "error": null
+  },
+  {
+    "tag": "04-cache-b",
+    "request_index": 4,
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "timing": {
+      "http_code": 200,
+      "time_namelookup": 0.045564,
+      "time_connect": 0.079037,
+      "time_starttransfer": 5.076542,
+      "time_total": 5.076851,
+      "size_download": 788
+    },
+    "content": "Based on the provided handbook excerpt, the current retention horizon for ordinary ledgers is **twenty-six months** from the closing date.",
+    "usage": {
+      "prompt_tokens": 2011,
+      "completion_tokens": 27,
+      "total_tokens": 2038,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 2011,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    },
+    "error": null
+  },
+  {
+    "tag": "05-stream-ttft",
+    "request_index": 5,
+    "curl_exit": 0,
+    "curl_stderr": "",
+    "timing": {
+      "http_code": 200,
+      "time_namelookup": 0.151456,
+      "time_connect": 0.17889,
+      "time_starttransfer": 5.330622,
+      "time_total": 5.539666,
+      "size_download": 1959
+    },
+    "content": "1, 2, 3, 4, 5",
+    "usage": {
+      "prompt_tokens": 15,
+      "completion_tokens": 13,
+      "total_tokens": 28,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "text_tokens": 15,
+        "audio_tokens": 0,
+        "image_tokens": 0
+      },
+      "completion_tokens_details": {
+        "text_tokens": 0,
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 0
+      },
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "input_tokens_details": null,
+      "claude_cache_creation_5_m_tokens": 0,
+      "claude_cache_creation_1_h_tokens": 0
+    },
+    "sse_bytes": 1959
+  }
+]

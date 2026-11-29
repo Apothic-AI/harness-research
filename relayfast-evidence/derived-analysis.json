@@ -1,0 +1,374 @@
+{
+ "relay": {
+  "rows": [
+   {
+    "ts": "12:09:58",
+    "prompt": 184622,
+    "completion": 10010,
+    "cache": 180224,
+    "cost": 0.00072,
+    "pred_candidate": 0.0007206372,
+    "delta": -6.371999999999064e-07,
+    "implied_cache_rate_$M": 0.0002964643998579547,
+    "cache_share_pct": 97.61783536089956
+   },
+   {
+    "ts": "12:04:17",
+    "prompt": 293904,
+    "completion": 2248,
+    "cache": 172032,
+    "cost": 0.002014,
+    "pred_candidate": 0.0020145695999999997,
+    "delta": -5.695999999995142e-07,
+    "implied_cache_rate_$M": 0.00029668898809524075,
+    "cache_share_pct": 58.53339866078719
+   },
+   {
+    "ts": "12:01:18",
+    "prompt": 282366,
+    "completion": 9315,
+    "cache": 157696,
+    "cost": 0.002476,
+    "pred_candidate": 0.0024762588,
+    "delta": -2.588000000002151e-07,
+    "implied_cache_rate_$M": 0.00029835886769480433,
+    "cache_share_pct": 55.84808369279588
+   },
+   {
+    "ts": "11:56:23",
+    "prompt": 92815,
+    "completion": 8640,
+    "cache": 0,
+    "cost": 0.00191,
+    "pred_candidate": 0.001910625,
+    "delta": -6.249999999999745e-07,
+    "implied_cache_rate_$M": null,
+    "cache_share_pct": 0.0
+   },
+   {
+    "ts": "11:50:38",
+    "prompt": 172527,
+    "completion": 6114,
+    "cache": 163840,
+    "cost": 0.000546,
+    "pred_candidate": 0.000546297,
+    "delta": -2.9699999999990585e-07,
+    "implied_cache_rate_$M": 0.0002981872558593756,
+    "cache_share_pct": 94.96484608206252
+   },
+   {
+    "ts": "11:47:21",
+    "prompt": 273154,
+    "completion": 7658,
+    "cache": 28416,
+    "cost": 0.00414,
+    "pred_candidate": 0.0041390748,
+    "delta": 9.25199999999779e-07,
+    "implied_cache_rate_$M": 0.0003325591216216001,
+    "cache_share_pct": 10.40292289331293
+   },
+   {
+    "ts": "11:43:20",
+    "prompt": 159266,
+    "completion": 4641,
+    "cache": 143360,
+    "cost": 0.00056,
+    "pred_candidate": 0.0005600579999999999,
+    "delta": -5.799999999993744e-08,
+    "implied_cache_rate_$M": 0.0002995954241071431,
+    "cache_share_pct": 90.01293433626762
+   },
+   {
+    "ts": "11:41:27",
+    "prompt": 150229,
+    "completion": 6433,
+    "cache": 137216,
+    "cost": 0.000622,
+    "pred_candidate": 0.0006223398,
+    "delta": -3.397999999999726e-07,
+    "implied_cache_rate_$M": 0.00029752361240671703,
+    "cache_share_pct": 91.33789082001478
+   }
+  ],
+  "totals": {
+   "prompt": 1608883,
+   "cache": 982784,
+   "noncache": 626099,
+   "completion": 55059,
+   "cost": 0.012988
+  },
+  "lsq_$M": {
+   "input": 0.01500299905237549,
+   "completion": 0.05996699975208346,
+   "cache_read": 0.0002981789858154151
+  },
+  "candidate_$M": {
+   "input": 0.015,
+   "completion": 0.06,
+   "cache_read": 0.0003
+  },
+  "max_abs_delta_candidate": 9.25199999999779e-07,
+  "billed_buckets_usd": {
+   "input_noncache": 0.009391485,
+   "cache_read": 0.0002948352,
+   "completion": 0.0033035399999999998
+  },
+  "effective_$M": {
+   "prompt_side_with_cache": 0.006020524923192053,
+   "completion": 0.06,
+   "all_tokens_blended": 0.007805560530355025
+  },
+  "per_request": 0.0016235,
+  "cache_share_pct": 61.08486446808127,
+  "cache_share_range_pct": [
+   0.0,
+   97.61783536089956
+  ],
+  "wall_seconds": {
+   "total": 2033,
+   "avg": 254.125
+  }
+ },
+ "subrouter_burst": {
+  "rows": 28,
+  "quota": 7827,
+  "usd": 0.015654,
+  "totals": {
+   "prompt": 1967286,
+   "noncache": 859830,
+   "cache": 1107456,
+   "completion": 81543
+  },
+  "providers": {
+   "Guansji API/stableai": 28
+  },
+  "rate_combos": {
+   "(0.00648, 4, 0.020061728395061727)": 28
+  },
+  "marginal_$M": {
+   "input": 0.01296,
+   "completion": 0.05184,
+   "cache_read": 0.00026,
+   "cache_creation_5m": 0.01296,
+   "cache_creation_1h": 0.02592
+  },
+  "billed_buckets_usd": {
+   "noncache_prompt": 0.011143396799999998,
+   "completion": 0.00422718912,
+   "cache_read": 0.00028793856
+  },
+  "quota_reconciliation_error": 2.2622399999991103,
+  "effective_$M": {
+   "prompt_side_with_cache": 0.005810713521064045,
+   "noncache_prompt": 0.012959999999999998,
+   "completion": 0.05183999999999999,
+   "all_tokens_blended": 0.007640461941919018
+  },
+  "per_request_usd": 0.0005590714285714286,
+  "cache_share_pct": 56.29359432233036,
+  "cache_share_range_pct": [
+   0.0,
+   98.67783466311045
+  ],
+  "span": [
+   "12:22:14",
+   "12:46:35"
+  ],
+  "stats": {
+   "quota": 7827,
+   "rpm": 2,
+   "token": 2048829,
+   "tpm": 211921
+  },
+  "stats_vs_rows": {
+   "quota_diff": 0,
+   "token_diff": 0
+  },
+  "wall_seconds": {
+   "total": 2230,
+   "avg": 79.64285714285714
+  }
+ },
+ "subrouter_day": {
+  "rows": 39,
+  "quota": 10352,
+  "usd": 0.020704,
+  "totals": {
+   "prompt": 2571402,
+   "noncache": 1136906,
+   "cache": 1434496,
+   "completion": 108028
+  },
+  "providers": {
+   "Guansji API/stableai": 39
+  },
+  "rate_combos": {
+   "(0.00648, 4, 0.020061728395061727)": 39
+  },
+  "marginal_$M": {
+   "input": 0.01296,
+   "completion": 0.05184,
+   "cache_read": 0.00026,
+   "cache_creation_5m": 0.01296,
+   "cache_creation_1h": 0.02592
+  },
+  "billed_buckets_usd": {
+   "noncache_prompt": 0.014734301759999999,
+   "completion": 0.00560017152,
+   "cache_read": 0.00037296895999999996
+  },
+  "quota_reconciliation_error": 1.7211199999983364,
+  "effective_$M": {
+   "prompt_side_with_cache": 0.005875110433918927,
+   "noncache_prompt": 0.012959999999999998,
+   "completion": 0.05184,
+   "all_tokens_blended": 0.007727016566956405
+  },
+  "per_request_usd": 0.0005308717948717948,
+  "cache_share_pct": 55.78653201638639,
+  "cache_share_range_pct": [
+   0.0,
+   98.67783466311045
+  ],
+  "span": [
+   "01:50:38",
+   "12:46:35"
+  ],
+  "stats": {
+   "quota": 10352,
+   "rpm": 2,
+   "token": 2679430,
+   "tpm": 211921
+  },
+  "stats_vs_rows": {
+   "quota_diff": 0,
+   "token_diff": 0
+  },
+  "wall_seconds": {
+   "total": 2982,
+   "avg": 76.46153846153847
+  }
+ },
+ "subrouter_first8": {
+  "rows": 8,
+  "quota": 3309,
+  "usd": 0.006618,
+  "totals": {
+   "prompt": 743649,
+   "noncache": 467553,
+   "cache": 276096,
+   "completion": 9411
+  },
+  "providers": {
+   "Guansji API/stableai": 8
+  },
+  "rate_combos": {
+   "(0.00648, 4, 0.020061728395061727)": 8
+  },
+  "marginal_$M": {
+   "input": 0.01296,
+   "completion": 0.05184,
+   "cache_read": 0.00026,
+   "cache_creation_5m": 0.01296,
+   "cache_creation_1h": 0.02592
+  },
+  "billed_buckets_usd": {
+   "noncache_prompt": 0.006059486879999999,
+   "completion": 0.00048786623999999996,
+   "cache_read": 7.178496e-05
+  },
+  "quota_reconciliation_error": 0.569039999999859,
+  "effective_$M": {
+   "prompt_side_with_cache": 0.008244846479992577,
+   "noncache_prompt": 0.012959999999999998,
+   "completion": 0.05183999999999999,
+   "all_tokens_blended": 0.008788144370966457
+  },
+  "per_request_usd": 0.00082725,
+  "cache_share_pct": 37.12719307092459,
+  "cache_share_range_pct": [
+   0.0,
+   98.67783466311045
+  ],
+  "span": [
+   "12:22:14",
+   "12:27:30"
+  ],
+  "wall_seconds": {
+   "total": 586,
+   "avg": 73.25
+  }
+ },
+ "compare": {
+  "relay_actual_usd": 0.012988,
+  "relay_workload_at_subrouter_rates_usd": 0.01122402544,
+  "relay_saving_if_on_subrouter_usd": 0.0017639745599999992,
+  "relay_saving_pct": 13.581571912534644,
+  "subrouter_burst_actual_usd": 0.015654,
+  "subrouter_workload_at_relay_rates_usd": 0.018122266799999998,
+  "subrouter_extra_if_on_relay_usd": 0.002468266799999997,
+  "subrouter_extra_pct": 15.767642775009563,
+  "rate_ratio_subrouter_over_relay": {
+   "input": 0.864,
+   "completion": 0.864,
+   "cache_read": 0.8666666666666667
+  }
+ },
+ "identity": {
+  "relay_rows": 8,
+  "relay_span": [
+   "11:41:27",
+   "12:09:58"
+  ],
+  "subrouter_day_usage_rows": 39,
+  "subrouter_day_span": [
+   "01:50:38",
+   "12:46:35"
+  ],
+  "subrouter_day_times": [
+   "01:50:38",
+   "01:51:10",
+   "01:53:05",
+   "01:53:32",
+   "01:55:36",
+   "01:56:12",
+   "01:58:34",
+   "01:59:17",
+   "02:00:07",
+   "02:01:26",
+   "02:01:56",
+   "12:22:14",
+   "12:24:45",
+   "12:25:07",
+   "12:25:26",
+   "12:25:52",
+   "12:26:07",
+   "12:26:44",
+   "12:27:30",
+   "12:28:01",
+   "12:28:28",
+   "12:28:35",
+   "12:28:46",
+   "12:29:45",
+   "12:30:47",
+   "12:32:11",
+   "12:35:34",
+   "12:38:55",
+   "12:39:08",
+   "12:39:22",
+   "12:39:38",
+   "12:40:12",
+   "12:40:42",
+   "12:42:54",
+   "12:43:06",
+   "12:44:18",
+   "12:44:44",
+   "12:45:49",
+   "12:46:35"
+  ],
+  "subrouter_rows_in_relay_window_model_filtered": 0,
+  "subrouter_rows_in_relay_window_all_models": 0,
+  "same_timestamps": [],
+  "same_prompt_completion_pairs": []
+ }
+}

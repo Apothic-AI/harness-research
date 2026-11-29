@@ -1,0 +1,26 @@
+HTTP/2 200 
+access-control-allow-headers: *
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+access-control-allow-origin: *
+cf-cache-status: DYNAMIC
+cf-ray: a5f8f9fcdcc09c93-SIN
+content-type: application/json
+date: Tue, 24 Nov 2026 14:06:56 GMT
+expect-ct: max-age=86400, enforce
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+permissions-policy: geolocation=()
+referrer-policy: same-origin
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8tbxrDAXILkDGYP6MDx%2BtlF42wVHdQmA0V3dNal0I%2BMgXJ7zXGVhFFPvxwzjFpNcChYbYqpmowh3r7foiKicTIcm5YunlyvTvSZUlXNEn5F6kQ%2BhT1wQ0rQYLQ%3D%3D"}]}
+server: railway-hikari
+strict-transport-security: max-age=31536000; includeSubDomains
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-new-api-version: 
+x-oneapi-request-id: 202611241406504999806278268d9d61Dfi47tD
+x-railway-request-id: fMMRgu69Siq-JEgoozsQ6Q
+x-xss-protection: 1; mode=block
+content-length: 670
+x-hikari-trace: atl1.1v22
+x-railway-edge: atl1
+

@@ -1,0 +1,30 @@
+HTTP/2 302 
+content-type: text/plain; charset=utf-8
+content-length: 1170
+location: https://us.aws.cdn.hf.co/xet-bridge-us/6ae21610aa85985ef6a55a12/52aa4783b1d555e3d6e74a5d07242a412a10e58a1b9b2a1599cf1fd838c601bb?X-Xet-Cas-Uid=public&xip=HQ0c04nblfg&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27loop9b-benchmark-results.png%3B+filename%3D%22loop9b-benchmark-results.png%22%3B&user_id=public&response-content-type=image%2Fpng&Expires=1795436465&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFlMjE2MTBhYTg1OTg1ZWY2YTU1YTEyLzUyYWE0NzgzYjFkNTU1ZTNkNmU3NGE1ZDA3MjQyYTQxMmExMGU1OGExYjliMmExNTk5Y2YxZmQ4MzhjNjAxYmJcXD9YLVhldC1DYXMtVWlkPXB1YmxpYyZ4aXA9SFEwYzA0bmJsZmcmcmVzcG9uc2UtY29udGVudC1kaXNwb3NpdGlvbj1pbmxpbmUlM0IrZmlsZW5hbWUlMkElM0RVVEYtOCUyNyUyN2xvb3A5Yi1iZW5jaG1hcmstcmVzdWx0cy5wbmclM0IrZmlsZW5hbWUlM0QlMjJsb29wOWItYmVuY2htYXJrLXJlc3VsdHMucG5nJTIyJTNCJnVzZXJfaWQ9cHVibGljJnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRXBvY2hUaW1lIjoxNzk1NDM2NDY1fX19XX0_&Signature=MEYCIQCfnk6oo9q5d0j1VuFIdPxTPIjELOfecxxm0iaRRlTlvAIhAM66bAIb27UlpZleNo1tdS6uLtm7k5aeFL9DeaPtL2wm&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256
+date: Mon, 23 Nov 2026 11:21:05 GMT
+x-powered-by: huggingface-moon
+x-request-id: Root=1-6b0421a1-261a725351dbca81683dde2f
+ratelimit: "resolvers";r=2997;t=31
+ratelimit-policy: "fixed window";"resolvers";q=3000;w=300
+cross-origin-opener-policy: same-origin
+referrer-policy: strict-origin-when-cross-origin
+access-control-max-age: 86400
+access-control-allow-origin: https://huggingface.co
+vary: Origin, Accept
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+x-repo-commit: 89d7970926e215f8da61726700cd026ccffbb6cb
+accept-ranges: bytes
+x-hf-warning: unauthenticated; Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+x-linked-size: 1148197
+x-linked-etag: "a7545bb81c6078c504b84eb6126fbc91b40391ed59bda6d593e1d3aa46a109d9"
+cache-control: no-store
+x-xet-hash: 52aa4783b1d555e3d6e74a5d07242a412a10e58a1b9b2a1599cf1fd838c601bb
+link: <https://huggingface.co/api/models/sensenova/SenseNova-Loop-9B-Preview/xet-read-token/89d7970926e215f8da61726700cd026ccffbb6cb>; rel="xet-auth", <https://cas-server.xethub.hf.co/v1/reconstructions/52aa4783b1d555e3d6e74a5d07242a412a10e58a1b9b2a1599cf1fd838c601bb>; rel="xet-reconstruction-info"
+x-cache: Miss from cloudfront
+via: 1.1 ddba66e53ff633c34296b8e866a481e2.cloudfront.net (CloudFront)
+x-amz-cf-pop: IAD55-P8
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: SCjqRohjtXVijHHHF6eBnNyE9RHMaZgmuB1UyVghzW0qhN5I-hLshA==
+strict-transport-security: max-age=31536000
+

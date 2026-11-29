@@ -1,0 +1,612 @@
+{
+  "cca": {
+    "id": {
+      "old": "28352",
+      "new": "28352",
+      "changed": false
+    },
+    "provider_name": {
+      "old": "OfficeCheaper",
+      "new": "OfficeCheaper",
+      "changed": false
+    },
+    "provider_slug": {
+      "old": "cca",
+      "new": "cca",
+      "changed": false
+    },
+    "billing_mode": {
+      "old": "tiered_expr",
+      "new": "tiered_expr",
+      "changed": false
+    },
+    "input_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "output_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "price_currency": {
+      "old": "USD",
+      "new": "USD",
+      "changed": false
+    },
+    "official_input_price": {
+      "old": 3,
+      "new": 3,
+      "changed": false
+    },
+    "official_output_price": {
+      "old": 15,
+      "new": 15,
+      "changed": false
+    },
+    "cache_read_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_creation_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_hit_rate": {
+      "old": 51.685253728356415,
+      "new": 37.106256902697595,
+      "changed": true
+    },
+    "availability": {
+      "old": 95.08196721311475,
+      "new": 95.16129032258065,
+      "changed": true
+    },
+    "avg_latency": {
+      "old": 14869,
+      "new": 15924,
+      "changed": true
+    },
+    "median_ttft": {
+      "old": 11014,
+      "new": 17292,
+      "changed": true
+    },
+    "total_requests": {
+      "old": 58,
+      "new": 59,
+      "changed": true
+    },
+    "total_tokens": {
+      "old": 3354035,
+      "new": 3384334,
+      "changed": true
+    },
+    "last_call_time": {
+      "old": 1795527951,
+      "new": 1795536464,
+      "changed": true
+    },
+    "updated_time": {
+      "old": 1795246024,
+      "new": 1795246024,
+      "changed": false
+    },
+    "context_length": {
+      "old": 1048576,
+      "new": 1048576,
+      "changed": false
+    },
+    "availability_windows_recent": [
+      {
+        "bucket_utc": 1795559400,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795561200,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795563000,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      }
+    ]
+  },
+  "fate86": {
+    "id": {
+      "old": "29292",
+      "new": "29292",
+      "changed": false
+    },
+    "provider_name": {
+      "old": "fate86api",
+      "new": "fate86api",
+      "changed": false
+    },
+    "provider_slug": {
+      "old": "fate86",
+      "new": "fate86",
+      "changed": false
+    },
+    "billing_mode": {
+      "old": "ratio",
+      "new": "ratio",
+      "changed": false
+    },
+    "input_price": {
+      "old": 1,
+      "new": 1,
+      "changed": false
+    },
+    "output_price": {
+      "old": 5,
+      "new": 5,
+      "changed": false
+    },
+    "price_currency": {
+      "old": "CNY",
+      "new": "CNY",
+      "changed": false
+    },
+    "official_input_price": {
+      "old": 3,
+      "new": 3,
+      "changed": false
+    },
+    "official_output_price": {
+      "old": 15,
+      "new": 15,
+      "changed": false
+    },
+    "cache_read_price": {
+      "old": 0.05,
+      "new": 0.05,
+      "changed": false
+    },
+    "cache_creation_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_hit_rate": {
+      "old": 3.300458633415744,
+      "new": 3.5713133644682276,
+      "changed": true
+    },
+    "availability": {
+      "old": 82.56410256410255,
+      "new": 82.58706467661692,
+      "changed": true
+    },
+    "avg_latency": {
+      "old": 16725,
+      "new": 16007,
+      "changed": true
+    },
+    "median_ttft": {
+      "old": 12859,
+      "new": 13042,
+      "changed": true
+    },
+    "total_requests": {
+      "old": 105,
+      "new": 110,
+      "changed": true
+    },
+    "total_tokens": {
+      "old": 1431411,
+      "new": 1435670,
+      "changed": true
+    },
+    "last_call_time": {
+      "old": 1795527597,
+      "new": 1795546688,
+      "changed": true
+    },
+    "updated_time": {
+      "old": 1795437697,
+      "new": 1795437697,
+      "changed": false
+    },
+    "context_length": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "availability_windows_recent": [
+      {
+        "bucket_utc": 1795559400,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795561200,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795563000,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      }
+    ]
+  },
+  "getapi": {
+    "id": {
+      "old": "29300",
+      "new": "29300",
+      "changed": false
+    },
+    "provider_name": {
+      "old": "GETAPI",
+      "new": "GETAPI",
+      "changed": false
+    },
+    "provider_slug": {
+      "old": "getapi",
+      "new": "getapi",
+      "changed": false
+    },
+    "billing_mode": {
+      "old": "ratio",
+      "new": "ratio",
+      "changed": false
+    },
+    "input_price": {
+      "old": 1.98,
+      "new": 1.98,
+      "changed": false
+    },
+    "output_price": {
+      "old": 9.9,
+      "new": 9.9,
+      "changed": false
+    },
+    "price_currency": {
+      "old": "USD",
+      "new": "USD",
+      "changed": false
+    },
+    "official_input_price": {
+      "old": 3,
+      "new": 3,
+      "changed": false
+    },
+    "official_output_price": {
+      "old": 15,
+      "new": 15,
+      "changed": false
+    },
+    "cache_read_price": {
+      "old": 0.099,
+      "new": 0.099,
+      "changed": false
+    },
+    "cache_creation_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_hit_rate": {
+      "old": -1,
+      "new": -1,
+      "changed": false
+    },
+    "availability": {
+      "old": 100,
+      "new": 100,
+      "changed": false
+    },
+    "avg_latency": {
+      "old": 22250,
+      "new": 19539,
+      "changed": true
+    },
+    "median_ttft": {
+      "old": 19524,
+      "new": 15958,
+      "changed": true
+    },
+    "total_requests": {
+      "old": 17,
+      "new": 20,
+      "changed": true
+    },
+    "total_tokens": {
+      "old": 1194115,
+      "new": 1245982,
+      "changed": true
+    },
+    "last_call_time": {
+      "old": 1795516237,
+      "new": 1795541317,
+      "changed": true
+    },
+    "updated_time": {
+      "old": 1795451006,
+      "new": 1795451006,
+      "changed": false
+    },
+    "context_length": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "availability_windows_recent": [
+      {
+        "bucket_utc": 1795559400,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795561200,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795563000,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      }
+    ]
+  },
+  "qingqing": {
+    "id": {
+      "old": "28593",
+      "new": "28593",
+      "changed": false
+    },
+    "provider_name": {
+      "old": "\u5c0f\u9752\u5de5\u4f5c\u5ba4",
+      "new": "\u5c0f\u9752\u5de5\u4f5c\u5ba4",
+      "changed": false
+    },
+    "provider_slug": {
+      "old": "qingqing",
+      "new": "qingqing",
+      "changed": false
+    },
+    "billing_mode": {
+      "old": "ratio",
+      "new": "ratio",
+      "changed": false
+    },
+    "input_price": {
+      "old": 2.7,
+      "new": 2.7,
+      "changed": false
+    },
+    "output_price": {
+      "old": 13.5,
+      "new": 13.5,
+      "changed": false
+    },
+    "price_currency": {
+      "old": "CNY",
+      "new": "CNY",
+      "changed": false
+    },
+    "official_input_price": {
+      "old": 3,
+      "new": 3,
+      "changed": false
+    },
+    "official_output_price": {
+      "old": 15,
+      "new": 15,
+      "changed": false
+    },
+    "cache_read_price": {
+      "old": 0.135,
+      "new": 0.135,
+      "changed": false
+    },
+    "cache_creation_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_hit_rate": {
+      "old": -1,
+      "new": -1,
+      "changed": false
+    },
+    "availability": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "avg_latency": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "median_ttft": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "total_requests": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "total_tokens": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "last_call_time": {
+      "old": 1795403912,
+      "new": 1795403912,
+      "changed": false
+    },
+    "updated_time": {
+      "old": 1795289669,
+      "new": 1795289669,
+      "changed": false
+    },
+    "context_length": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "availability_windows_recent": [
+      {
+        "bucket_utc": 1795559400,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795561200,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795563000,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      }
+    ]
+  },
+  "zhuang": {
+    "id": {
+      "old": "28609",
+      "new": "28609",
+      "changed": false
+    },
+    "provider_name": {
+      "old": "\u5c0f\u5e84\u5de5\u4f5c\u5ba4",
+      "new": "\u5c0f\u5e84\u5de5\u4f5c\u5ba4",
+      "changed": false
+    },
+    "provider_slug": {
+      "old": "zhuang",
+      "new": "zhuang",
+      "changed": false
+    },
+    "billing_mode": {
+      "old": "ratio",
+      "new": "ratio",
+      "changed": false
+    },
+    "input_price": {
+      "old": 2.7,
+      "new": 2.7,
+      "changed": false
+    },
+    "output_price": {
+      "old": 13.5,
+      "new": 13.5,
+      "changed": false
+    },
+    "price_currency": {
+      "old": "CNY",
+      "new": "CNY",
+      "changed": false
+    },
+    "official_input_price": {
+      "old": 3,
+      "new": 3,
+      "changed": false
+    },
+    "official_output_price": {
+      "old": 15,
+      "new": 15,
+      "changed": false
+    },
+    "cache_read_price": {
+      "old": 0.135,
+      "new": 0.135,
+      "changed": false
+    },
+    "cache_creation_price": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "cache_hit_rate": {
+      "old": -1,
+      "new": -1,
+      "changed": false
+    },
+    "availability": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "avg_latency": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "median_ttft": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "total_requests": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "total_tokens": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "last_call_time": {
+      "old": 1795403881,
+      "new": 1795403881,
+      "changed": false
+    },
+    "updated_time": {
+      "old": 1795288697,
+      "new": 1795288697,
+      "changed": false
+    },
+    "context_length": {
+      "old": 0,
+      "new": 0,
+      "changed": false
+    },
+    "availability_windows_recent": [
+      {
+        "bucket_utc": 1795559400,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795561200,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      },
+      {
+        "bucket_utc": 1795563000,
+        "availability": -1,
+        "successes": 0,
+        "total": 0
+      }
+    ]
+  }
+}

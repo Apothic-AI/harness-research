@@ -1,0 +1,15 @@
+HTTP/2 200 
+content-type: image/png
+accept-ranges: bytes
+content-disposition: inline; filename*=UTF-8''loop9b-benchmark-results.png; filename="loop9b-benchmark-results.png";
+etag: "52aa4783b1d555e3d6e74a5d07242a412a10e58a1b9b2a1599cf1fd838c601bb"
+content-security-policy: default-src 'none'; media-src 'self'; sandbox allow-same-origin
+access-control-allow-headers: Content-Range, Content-Type, Content-Disposition, ETag
+access-control-expose-headers: *
+content-length: 1148197
+vary: origin, access-control-request-method, access-control-request-headers
+access-control-allow-origin: *
+x-request-id: 01M8427HS10C4RWB01M1R08YWZ
+x-hf-cdn-pop: aws-us-east-1
+date: Mon, 23 Nov 2026 11:21:32 GMT
+

@@ -1,0 +1,21 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Tool caches and live runtime state
+graft/.cache/
+.dagr/
+*.log
+*.tmp
+
+# Editor and OS noise
+.DS_Store
+*.swp
+*~
+
+# Backups left by fleet tooling
+*.bak
+*.bak-*
