@@ -19,3 +19,8 @@ graft/.cache/
 # Backups left by fleet tooling
 *.bak
 *.bak-*
+
+# Beads local server state — joined by the overlord, never tracked
+.beads/
+.beads.gate.lock
+.beads-credential-key
