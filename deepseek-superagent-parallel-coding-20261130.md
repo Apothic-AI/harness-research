@@ -18,6 +18,9 @@ test suite.
   Autonomous Agent System".
 - Retrieved: 2026-12-01. All figures below are the article's, from its own two
   test runs; they are not independently reproduced here.
+- Companion: `antigravity-orchestrator-swarm-20261130.md` — Google's shipped
+  `/swarm` (isolated workspaces plus verifier agents) as the commercial answer
+  to the merge loss measured here; see §7.
 
 ## 1. The architecture
 
@@ -160,7 +163,8 @@ plus regression gate is wired into the merge path.
   and one of them passed CI. The rule "never merge by file copy; rebase each
   worktree through git with a regression gate" is already fleet policy — this
   is the measured failure it prevents, with a false-negative case that a test
-  suite did not catch.
+  suite did not catch. Google ships the other half of the same rule in
+  `/swarm` — see `antigravity-orchestrator-swarm-20261130.md`.
 - **The zero-invocation result indicts prompt-based delegation.** A tool the
   model is told to use, sitting right there, went unused five times out of five.
   That is the same failure shape as the Nov 30 leader-delegation correction
