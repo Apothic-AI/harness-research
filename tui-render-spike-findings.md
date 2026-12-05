@@ -64,8 +64,11 @@ Pinned by three assertions: `null` accepted on submit; a foreign origin still 40
   manifests, not `spike/`).
 - **Multiplexer caveat is real but not fatal here.** PixelGUI warns multiplexers degrade
   performance and can lose capabilities. Measured in herdr: works, kitty renderer, keys arrive.
-  herdr has a `kitty_graphics` config key (unset here, default applies) — that is the switch a
-  rollout would document.
+  herdr has a `kitty_graphics` config key — that is the switch a rollout would document.
+  *(Amended 2026-12-04: this said "unset here, default applies". The live config sets it under
+  `[experimental]`, which herdr 0.9.5 does read — as a deprecated compatibility key behind
+  `[terminal]`. The value there is `true`, the same as the default, which is why it looked
+  unset. See `src/herdr-plugins/unblock/docs/tui-open-page.md`.)*
 - **Not verified:** herdr's *mouse* forwarding (keys were verified in-pane; the click was verified
   at the X level in ghostty). And I cannot see the operator's screen — fidelity is measured from a
   captured window, which is the stronger evidence anyway.
