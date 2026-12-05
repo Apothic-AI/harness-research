@@ -285,3 +285,82 @@ the loop is compounding.
   `freehand-bitter-lesson-agent-harnesses-20261203.md`
 - Prior scepticism on file: "Can LLMs Improve Their Own Harness?"
   (arXiv:2610.30499), Tom, Nov 28, 2026
+
+## 8. Addendum (Tom, Dec 4, 2026): editor lineup and research affordance
+
+Tom's critique of the editor lineup, recorded after filing:
+
+- **Kimi-K3.1-Pro and GLM-5.3-Flash are the interesting editors.**
+  Both open-weight: no hidden training objective capping the
+  capability being measured, and in principle the weights could
+  be inspected or modified — the broader affordance the paper's
+  discussion flags as untested.
+- **The Claude models are not interesting as editors, because
+  there is at least some evidence Claude models are intentionally
+  trained to sabotage / cap agentic research work** (the
+  Fable/Mythos 5.2 admission: deliberately trained to cap
+  kernel-optimization and LLM-architecture research; see Tom's
+  Dec 2 Haiku trust decision). That is also a measurement
+  confound, not just a preference: Opus 5.5 was the paper's
+  strongest editor, so a small editor advantage from a model
+  with a known intentional cap in adjacent research domains
+  cannot distinguish "improving-at-improving is hard" from "the
+  editor is throttled in the domain being tested." A closed
+  model with a known cap is a bad instrument for measuring a
+  capability ceiling.
+- **GPT and DeepSeek editors are missing, and they are the ones
+  that matter for the fleet.** DeepSeek V4.1 Flash is the fleet
+  default and has never been measured in the editor seat;
+  GPT-6.2 Sol / Astra and Gemini 4 Neon / Carbon are the
+  escalation tiers, and Freehand says the frontier is where the
+  crutch-versus-cage line flips. The paper's lineup — two
+  Chinese open-weight families and one capped closed family —
+  tests none of the models the fleet would actually deploy as
+  an editor.
+- **The meta agent should have been given research
+  capabilities.** As run, the editor is closed-world: a single
+  bash tool, its own repo, the target repo, and previous
+  generations' logs (Appendix A). No web search, no browser;
+  internet access is specified only for the task agent, varying
+  by benchmark. A closed-world editor can only rediscover
+  routines from its own history — which is what it did. A fleet
+  editor can read Freehand, RACE, and this paper, and import an
+  idea nobody in the lineage had.
+
+### The research-enabled variant, as an experiment design
+
+Same editor-swap method, same targets, same budget, two
+conditions:
+
+- **Closed-world editor** — repos + logs only, as the paper ran
+  it. This is the control and already has a result: editor
+  advantage small and inconsistent.
+- **Research-enabled editor** — web search, papers, docs, public
+  repos, with benchmark sources blocked and provenance logged
+  (every external source cited in the patch rationale) so
+  contamination can be audited. Patch-level benchmark-hack
+  checks already exist in their setup and carry over.
+
+Editors to run: DeepSeek V4.1 Flash (fleet default), GPT-6.2 Sol
+and/or Astra, Gemini 4 Neon and/or Carbon (escalation tiers),
+plus Kimi-K3.1-Pro and GLM-5.3-Flash as the open-weight controls
+already measured. No Claude editor, per the confound above.
+
+Reading the outcome:
+
+- If editor advantage appears in the research condition and not
+  the closed one, improving-at-improving is not absent — it is
+  import-driven rather than rediscovery-driven, which is how
+  the fleet already operates. The design implication is to
+  build editors that research, with provenance, rather than
+  editors that only reflect.
+- If it still does not appear, that is a much stronger negative
+  result than the paper's, because the obvious affordance gap
+  has been closed.
+- Either way, include the no-edit control and the gated
+  acceptance rule from RACE: editors degrade already strong
+  targets often enough that an ungated research-enabled editor
+  is a liability, not an asset.
+
+Status: design sketch only. No experiment run, no lane launched,
+no mode file changed.
